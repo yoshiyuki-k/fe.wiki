@@ -21,3 +21,6 @@ Welcome to the fe wiki!
 #include <boost/python.hpp>
 #pragma warning(pop)
 ```
+
+## Android
+Android Studioでやってみる。[ここ](http://www.gaprot.jp/pickup/android-ide/vol3/)に従ってJDK7とAndroid Studioをインストール。JDKはCPUとPSUの二種類あるが、ひとまずはCPUでよいようだ。
